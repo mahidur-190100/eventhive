@@ -30,4 +30,28 @@ export const list = async (req: Request, res: Response, next: NextFunction) => {
   } catch (error) {
     next(error);
   }
+}
+
+import { cancelBooking } from './booking.cancel.service';
+import { AppError } from '../../utils/AppError';
+
+export const cancel = async (req: Request, res: Response, next: NextFunction) => {
+  try {
+    const id = Number(req.params.id);
+    if (isNaN(id) || id <= 0) {
+      throw new AppError(400, 'Invalid booking id');
+    }
+
+    const userId = req.user!.id;
+    const booking = await cancelBooking(id, userId);
+
+    res.status(200).json({
+      success: true,
+      message: 'Booking cancelled successfully',
+      data: booking,
+    });
+  } catch (error) {
+    next(error);
+  }
+
 };
