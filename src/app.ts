@@ -3,6 +3,7 @@ import { errorHandler } from './middleware/error.middleware';
 import { authRouter } from './modules/auth/auth.route';
 import { authMiddleware } from './middleware/auth.middleware';
 import { eventRoute } from './modules/event/event.route';
+import { bookingRoute } from './modules/booking/booking.route';
 
 const app = express();
 
@@ -24,6 +25,8 @@ app.get('/api/v1/test-auth', authMiddleware.auth, (req: Request, res: Response) 
   res.json({ success: true, user: req.user });
 });
 
+
+app.use('/api/v1/bookings', bookingRoute);
 
 app.use(errorHandler);
 
