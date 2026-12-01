@@ -1,6 +1,8 @@
 import type { Request, Response, NextFunction } from 'express';
 import { bookTicket } from './booking.create.service';
 import { getUserBookings } from './booking.list.service';
+import { cancelBooking } from './booking.cancel.service';
+import { AppError } from '../../utils/AppError';
 
 
 export const create = async (req: Request, res: Response, next: NextFunction) => {
@@ -32,8 +34,7 @@ export const list = async (req: Request, res: Response, next: NextFunction) => {
   }
 }
 
-import { cancelBooking } from './booking.cancel.service';
-import { AppError } from '../../utils/AppError';
+
 
 export const cancel = async (req: Request, res: Response, next: NextFunction) => {
   try {
