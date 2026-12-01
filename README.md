@@ -2,6 +2,11 @@
 
 EventHive is a scalable, modular backend platform designed for managing community events, ticket reservations with seat-count inventory, and role-based event organization. This project is built using Node.js, TypeScript, Express.js, and PostgreSQL, strictly following a feature-based modular and layered architecture (Route -> Controller -> Service -> DB).
 
+## Deployment Link-
+
+https://eventhive-lilac.vercel.app/
+
+
 ## Technology Stack
 - Runtime: Node.js (v22.x / v24.x)
 - Language: TypeScript (Strict mode enabled)
