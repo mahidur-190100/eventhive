@@ -27,7 +27,6 @@ export const create = async (
   }
 }
 
-//list
 export const list = async (
   req: Request,
   res: Response,
@@ -47,7 +46,6 @@ export const list = async (
   }
 }
 
-// getbyID
   export const getById = async (
   req: Request,
   res: Response,

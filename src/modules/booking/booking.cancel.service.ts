@@ -2,7 +2,7 @@ import pool from '../../db';
 import { AppError } from '../../utils/AppError';
 
 export const cancelBooking = async (bookingId: number, userId: number) => {
-  // ===== TRANSACTION START =====
+  
   const client = await pool.connect();
 
   try {
