@@ -7,6 +7,12 @@ EventHive is a scalable, modular backend platform designed for managing communit
 https://eventhive-lilac.vercel.app/
 
 
+## Vedio Link-
+
+https://drive.google.com/drive/folders/1KfIzJDbozPa1l1tR4hx5x-43EFohAbGh?usp=sharing
+
+
+
 ## Technology Stack
 - Runtime: Node.js (v22.x / v24.x)
 - Language: TypeScript (Strict mode enabled)
